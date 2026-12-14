@@ -55,11 +55,3 @@ The project is implemented in a Jupyter notebook and runs on Kaggle Notebooks.
 5. Enable Internet and select a GPU accelerator if available.
 6. Run all notebook cells in order.
 7. Open the generated Gradio link and allow webcam access.
-
-**Note:** Update the dataset paths (`TRAIN_DIR` and `MY_DIR`) in the notebook if necessary. The project recognizes static fingerspelling signs, not complete sign-language sentences.
-
-## Author
-
-**Rahma Jerbi**
-
-[GitHub](https://github.com/rjerbi) | [LinkedIn](https://www.linkedin.com/in/rahma-jerbi-09375b447/)
