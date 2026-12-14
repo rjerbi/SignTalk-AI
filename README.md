@@ -55,3 +55,9 @@ The project is implemented in a Jupyter notebook and runs on Kaggle Notebooks.
 5. Enable Internet and select a GPU accelerator if available.
 6. Run all notebook cells in order.
 7. Open the generated Gradio link and allow webcam access.
+
+## Demo
+
+Watch the project demonstration:
+
+[▶ Watch SignTalk AI Demo](https://drive.google.com/file/d/1lbDOhnMcx2HPqtYYWD16s0pcXf7k9o3k/view?usp=sharing)
